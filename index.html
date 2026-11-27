@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LokaNusa — Atlas Budaya Nusantara</title>
+  <meta name="description" content="Jelajahi kekayaan budaya, peta wisata interaktif, galeri destinasi, dan studio audio alat musik tradisional dari Sabang hingga Merauke." />
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/images/logo-icon.png" />
+
+  <!-- Tipografi Editorial Nusantara -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ====================================================================
+       NAVIGASI UTAMA
+       ==================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/images/logo-icon.png" alt="LokaNusa Icon" class="brand-logo-img" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">LokaNusa</span>
+          <span class="brand-tag">Atlas Budaya Nusantara</span>
+        </span>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#peta-nusantara">Peta Interaktif</a></li>
+          <li><a href="#destinasi">Galeri &amp; Destinasi</a></li>
+          <li><a href="#studio-audio">Studio Musik Daerah</a></li>
+          <li><a href="#warisan">Warisan Takbenda</a></li>
+          <li><a href="#kuis">Kuis Budaya</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="wishlist-btn" id="openWishlistBtn" type="button" aria-label="Buka daftar destinasi favorit">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+          <span>Favorit</span>
+          <span class="wishlist-badge" id="wishlistCount">0</span>
+        </button>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================================================
+       HERO SECTION
+       ==================================================================== -->
+  <section class="hero" id="beranda">
+    <div class="hero-bg">
+      <img src="assets/images/hero-nusantara.jpg" alt="Panorama sawah terasering, gunung berapi, dan candi Nusantara saat matahari terbit" />
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="hero-pill">
+        <span>✦ Media Interaktif Multimedia Nusantara</span>
+      </div>
+      <h1 class="hero-title">
+        Menyelami Jiwa <em>Budaya</em> &amp; Pesona Wisata Daerah Indonesia
+      </h1>
+      <p class="hero-desc">
+        Jelajahi ragam arsitektur adat, lanskap alam memukau, hingga dengarkan langsung alunan instrumen tradisional dari Sumatera sampai Papua dalam satu panggung digital interaktif.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#peta-nusantara" class="btn btn-primary">
+          <span>Jelajahi Peta Nusantara</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#studio-audio" class="btn btn-secondary">
+          <span>Dengarkan Alat Musik Daerah</span>
+        </a>
+        <button type="button" class="btn btn-secondary" id="heroNarrationBtn">
+          <span>▶ Narasi Pengantar</span>
+        </button>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <div class="stat-value">6 Wilayah</div>
+          <div class="stat-label">Sumatera hingga Papua</div>
+        </div>
+        <div>
+          <div class="stat-value">6 Instrumen</div>
+          <div class="stat-label">Sintesis Web Audio Interaktif</div>
+        </div>
+        <div>
+          <div class="stat-value">100% Lokal</div>
+          <div class="stat-label">Aset Galeri &amp; Edukasi Mandiri</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="batik-divider" aria-hidden="true"></div>
+
+  <!-- ====================================================================
+       PETA NUSANTARA INTERAKTIF
+       ==================================================================== -->
+  <section class="section" id="peta-nusantara">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Eksplorasi Geografis</span>
+        <h2 class="section-title">Peta Interaktif Budaya &amp; Wisata Nusantara</h2>
+        <p class="section-subtitle">
+          Klik salah satu pulau atau gugusan kepulauan di peta di bawah ini untuk melihat profil suku bangsa, rumah adat, kuliner khas, dan destinasi unggulannya.
+        </p>
+      </div>
+
+      <div class="map-layout">
+        <div class="map-canvas-card">
+          <div>
+            <div class="map-toolbar" id="mapToolbar">
+              <!-- Diisi dinamis oleh JS -->
+            </div>
+
+            <div class="nusantara-svg-wrap">
+              <svg class="nusantara-svg" id="nusantaraSvg" viewBox="-14 -16 728 276" role="img" aria-label="Peta Interaktif Indonesia">
+                <!-- Peta 34 provinsi Indonesia dirender dinamis dari js/map-paths.js -->
+              </svg>
+              <span class="map-hover-badge" id="mapHoverBadge">Arahkan kursor ke pulau/provinsi</span>
+            </div>
+          </div>
+
+          <div class="map-hint">
+            <span>💡 Tip: Klik langsung siluet pulau atau tombol wilayah di atas untuk mengganti sorotan budaya daerah.</span>
+          </div>
+        </div>
+
+        <aside class="region-panel" id="regionPanel" aria-live="polite">
+          <!-- Diisi dinamis oleh JS -->
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       GALERI DESTINASI & FILTER KATEGORI
+       ==================================================================== -->
+  <section class="section section-ivory" id="destinasi">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Kurasi Destinasi &amp; Adat</span>
+        <h2 class="section-title">Galeri Wisata &amp; Warisan Daerah</h2>
+        <p class="section-subtitle">
+          Saring destinasi berdasarkan kategori wisata, wilayah pulau, atau cari kuliner dan tradisi tertentu. Klik foto untuk membuka Lightbox layar penuh.
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-groups" id="categoryFilters">
+          <button type="button" class="filter-btn active" data-category="all">Semua Kategori</button>
+          <button type="button" class="filter-btn" data-category="alam">Wisata Alam</button>
+          <button type="button" class="filter-btn" data-category="sejarah">Sejarah &amp; Candi</button>
+          <button type="button" class="filter-btn" data-category="adat">Adat &amp; Tradisi</button>
+        </div>
+
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="search" id="searchInput" class="search-input" placeholder="Cari daerah, rumah adat, kuliner..." aria-label="Cari destinasi atau budaya" />
+        </div>
+      </div>
+
+      <div class="region-filter-row" id="regionFilters">
+        <span class="region-filter-label">Wilayah:</span>
+        <!-- Diisi dinamis oleh JS -->
+      </div>
+
+      <div class="destination-grid" id="destinationGrid">
+        <!-- Diisi dinamis oleh JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       STUDIO AUDIO ALAT MUSIK & NARASI BUDAYA
+       ==================================================================== -->
+  <section class="section section-dark" id="studio-audio">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Multimedia Audio &amp; Narasi</span>
+        <h2 class="section-title">Studio Instrumen Musik Tradisional Nusantara</h2>
+        <p class="section-subtitle">
+          Dibangun dengan Web Audio API &amp; Speech Synthesis. Putar melodi otomatis, mainkan langsung bilah nada pentatonisnya, atau dengarkan narasi pengantar budaya.
+        </p>
+      </div>
+
+      <div class="audio-studio-grid">
+        <div class="instrument-list" id="instrumentList">
+          <!-- Diisi dinamis oleh JS -->
+        </div>
+
+        <div class="studio-deck">
+          <div class="deck-header">
+            <div>
+              <h3 class="deck-title" id="deckTitle">Angklung</h3>
+              <div class="deck-origin" id="deckOrigin">Jawa Barat • Warisan Budaya UNESCO</div>
+            </div>
+            <span class="instrument-badge" id="deckBadge">Bambu • Pentatonis Sunda</span>
+          </div>
+
+          <div class="visualizer-wrap">
+            <canvas id="audioVisualizer" width="600" height="120" aria-label="Visualisator gelombang frekuensi suara instrumen"></canvas>
+            <span class="visualizer-status" id="visualizerStatus">Siap Dimainkan</span>
+          </div>
+
+          <p class="deck-desc" id="deckDesc"></p>
+
+          <div class="deck-controls">
+            <button type="button" class="btn btn-gold" id="toggleLoopBtn">▶ Putar Melodi Otomatis</button>
+            <button type="button" class="btn btn-secondary" id="speakInstrumentBtn">🔊 Dengarkan Narasi Suara</button>
+          </div>
+
+          <div class="pad-section-title">Papan Nada Interaktif (Klik untuk Memainkan Sendiri)</div>
+          <div class="note-pads" id="notePads">
+            <!-- Diisi dinamis oleh JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       WARISAN TAKBENDA & KULINER NUSANTARA
+       ==================================================================== -->
+  <section class="section" id="warisan">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">Ragam Ekspresi Budaya</span>
+        <h2 class="section-title">Wastra, Seni Pertunjukan &amp; Kuliner</h2>
+        <p class="section-subtitle">
+          Selain lanskap wisata, jiwa daerah Indonesia hidup dalam tenunan kain adat, tarian kolosal, perkapalan tradisional, hingga cita rasa rempah.
+        </p>
+      </div>
+
+      <div class="destination-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));" id="heritageGrid">
+        <!-- Diisi dinamis oleh JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       KUIS INTERAKTIF BUDAYA NUSANTARA
+       ==================================================================== -->
+  <section class="section section-ivory" id="kuis">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">Uji Wawasan Daerah</span>
+        <h2 class="section-title">Kuis Interaktif Warisan Nusantara</h2>
+        <p class="section-subtitle">
+          Seberapa kenal Anda dengan tradisi, arsitektur, dan musik daerah di Indonesia? Uji pengetahuan Anda dalam 5 pertanyaan singkat.
+        </p>
+      </div>
+
+      <div class="quiz-card" id="quizCard">
+        <!-- Diisi dinamis oleh JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">LokaNusa</h3>
+          <p>
+            Platform media pembelajaran dan pengenalan budaya serta destinasi wisata daerah Nusantara. Menggabungkan eksplorasi peta, galeri visual, narasi suara, dan sintesis instrumen tradisional.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-title" style="font-size: 1.15rem;">Navigasi Cepat</h4>
+          <ul class="footer-links">
+            <li><a href="#peta-nusantara">Peta Interaktif Nusantara</a></li>
+            <li><a href="#destinasi">Galeri &amp; Filter Destinasi</a></li>
+            <li><a href="#studio-audio">Studio Musik Tradisional</a></li>
+            <li><a href="#kuis">Kuis Wawasan Budaya</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title" style="font-size: 1.15rem;">Wilayah Sorotan</h4>
+          <ul class="footer-links">
+            <li><a href="#peta-nusantara" data-jump-region="sumatera">Sumatera &amp; Minangkabau</a></li>
+            <li><a href="#peta-nusantara" data-jump-region="jawa">Jawa &amp; Candi Borobudur</a></li>
+            <li><a href="#peta-nusantara" data-jump-region="bali-nusra">Bali &amp; Nusa Tenggara</a></li>
+            <li><a href="#peta-nusantara" data-jump-region="papua-maluku">Papua &amp; Raja Ampat</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 LokaNusa — Media Pengenalan Budaya &amp; Wisata Daerah</span>
+        <span>Dibangun dengan HTML5, CSS3, Vanilla JS &amp; Web Audio API</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       MODAL DETAIL DESTINASI
+       ==================================================================== -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeDetailModal" aria-label="Tutup modal detail">✕</button>
+      <img src="" alt="" class="modal-hero-img" id="modalHeroImg" />
+      <div class="modal-body">
+        <div class="modal-meta-row" id="modalMetaRow"></div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p id="modalDesc" style="color: var(--text-secondary);"></p>
+
+        <div class="modal-grid" id="modalInfoGrid"></div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="modalSpeakBtn">🔊 Putar Narasi Budaya</button>
+          <button type="button" class="btn btn-outline" id="modalLightboxBtn">🔍 Perbesar Foto (Lightbox)</button>
+          <button type="button" class="btn btn-outline" id="modalFavBtn">♡ Simpan ke Favorit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       MODAL DAFTAR FAVORIT (WISHLIST)
+       ==================================================================== -->
+  <div class="modal-backdrop" id="wishlistModal" role="dialog" aria-modal="true" aria-labelledby="wishlistTitle">
+    <div class="modal-dialog" style="max-width: 620px;">
+      <button type="button" class="modal-close" id="closeWishlistModal" aria-label="Tutup daftar favorit">✕</button>
+      <div class="modal-body">
+        <span class="eyebrow">Rencana Kunjungan Budaya</span>
+        <h3 class="modal-title" id="wishlistTitle" style="font-size: 1.9rem;">Destinasi Favorit Anda</h3>
+        <p style="color: var(--text-secondary); font-size: 0.92rem;">
+          Daftar ini tersimpan otomatis di browser Anda untuk merencanakan perjalanan wisata budaya berikutnya.
+        </p>
+        <div class="wishlist-drawer-items" id="wishlistItems"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       LIGHTBOX GALERI LAYAR PENUH
+       ==================================================================== -->
+  <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="Penampil foto layar penuh">
+    <button type="button" class="modal-close" id="closeLightbox" style="top: 1.25rem; right: 1.25rem;" aria-label="Tutup Lightbox">✕</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Foto sebelumnya">‹</button>
+    <div class="lightbox-stage">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Foto berikutnya">›</button>
+    <div class="lightbox-caption">
+      <h4 id="lightboxTitle"></h4>
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="js/map-paths.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
